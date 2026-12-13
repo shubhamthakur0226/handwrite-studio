@@ -1,0 +1,181 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Caveat:wght@400;500;600;700&family=Comic+Neue:wght@400;700&family=Homemade+Apple&family=Indie+Flower&family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Shadows+Into+Light&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f8;
+  color: #252b3a;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  background: #ffffff;
+  padding: 22px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #6554c0;
+}
+
+.tagline {
+  color: #777;
+  font-size: 14px;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  padding: 35px 5%;
+}
+
+.editor,
+.preview-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #0000000d;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+p {
+  color: #777;
+  font-size: 14px;
+}
+
+textarea {
+  width: 100%;
+  height: 250px;
+  padding: 15px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  resize: vertical;
+  outline-color: #6554c0;
+}
+
+.controls {
+  display: grid;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+}
+
+.paper {
+  min-height: 430px;
+  padding: 30px 35px;
+  margin-top: 20px;
+  background-color: #fffefa;
+  border: 1px solid #ddd;
+  overflow-wrap: anywhere;
+}
+
+.lined {
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 31px,
+    #b9d5ef 32px
+  );
+  background-position: 0 8px;
+}
+
+.grid {
+  background-image:
+    linear-gradient(#d8e4ef 1px, transparent 1px),
+    linear-gradient(90deg, #d8e4ef 1px, transparent 1px);
+  background-size: 25px 25px;
+}
+
+.handwriting {
+  color: #174a9c;
+  font-family: cursive;
+  font-size: 21px;
+  line-height: 32px;
+  white-space: pre-wrap;
+}
+
+.clear-btn {
+  margin-top: 20px;
+  padding: 11px 20px;
+  background: #6554c0;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #5140a5;
+}
+
+@media (max-width: 750px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.buttons button {
+  padding: 11px 16px;
+  background: #6554c0;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background: #5140a5;
+}
+
+#status {
+  margin-top: 15px;
+  color: #16804a;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.handwriting {
+  font-size: 22px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
